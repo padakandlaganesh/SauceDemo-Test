@@ -1,0 +1,8 @@
+<suite name="SauceDemo Test">
+    <test name="Login Test">
+        <classes>
+            <class name="org.tests.LoginTest"/>
+            <class name="org.tests.ProductsTest"/>
+        </classes>
+    </test>
+</suite>
